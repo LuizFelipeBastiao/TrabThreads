@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 780" font-family="Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="333" height="780" fill="#FAFAFC"/>
+  <rect x="333" y="0" width="334" height="780" fill="#F5F5F5"/>
+  <rect x="667" y="0" width="333" height="780" fill="#F5FAF5"/>
+  <line x1="333" y1="0" x2="333" y2="780" stroke="#DDD"/>
+  <line x1="667" y1="0" x2="667" y2="780" stroke="#DDD"/>
+
+  <rect x="0" y="0" width="333" height="44" fill="#6B5BD3"/>
+  <text x="166" y="29" text-anchor="middle" fill="white" font-size="17" font-weight="600">Cliente</text>
+  <rect x="333" y="0" width="334" height="44" fill="#5C5C5C"/>
+  <text x="500" y="29" text-anchor="middle" fill="white" font-size="17" font-weight="600">Barbearia (monitor)</text>
+  <rect x="667" y="0" width="333" height="44" fill="#4A9D5C"/>
+  <text x="833" y="29" text-anchor="middle" fill="white" font-size="17" font-weight="600">Barbeiro</text>
+
+  <circle cx="166" cy="75" r="9" fill="black"/>
+  <circle cx="833" cy="75" r="9" fill="black"/>
+
+  <line x1="166" y1="84" x2="166" y2="115" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="833" y1="84" x2="833" y2="115" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="56" y="120" width="220" height="48" rx="22" fill="#E9E5FA" stroke="#6B5BD3" stroke-width="2"/>
+  <text x="166" y="149" text-anchor="middle" font-size="14">Chegar na barbearia</text>
+
+  <rect x="723" y="120" width="220" height="48" rx="22" fill="#DDF0E0" stroke="#4A9D5C" stroke-width="2"/>
+  <text x="833" y="149" text-anchor="middle" font-size="14">proximoCliente()</text>
+
+  <line x1="166" y1="168" x2="166" y2="195" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+
+  <polygon points="166,200 256,240 166,280 76,240" fill="#FFF" stroke="#6B5BD3" stroke-width="2"/>
+  <text x="166" y="236" text-anchor="middle" font-size="12">há cadeira</text>
+  <text x="166" y="252" text-anchor="middle" font-size="12">livre?</text>
+
+  <line x1="76" y1="240" x2="40" y2="240" stroke="#333" stroke-width="2"/>
+  <text x="58" y="230" text-anchor="middle" font-size="11" font-style="italic" fill="#666">não</text>
+  <line x1="40" y1="240" x2="40" y2="700" stroke="#333" stroke-width="2"/>
+  <line x1="40" y1="700" x2="156" y2="700" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+
+  <line x1="166" y1="280" x2="166" y2="305" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="176" y="295" font-size="11" font-style="italic" fill="#666">sim</text>
+
+  <rect x="56" y="310" width="220" height="48" rx="22" fill="#E9E5FA" stroke="#6B5BD3" stroke-width="2"/>
+  <text x="166" y="339" text-anchor="middle" font-size="14">Sentar na cadeira</text>
+
+  <line x1="276" y1="334" x2="390" y2="194" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="290" y="270" font-size="11" font-style="italic" fill="#666">entra fila</text>
+  <text x="290" y="285" font-size="11" font-style="italic" fill="#666">notifyAll()</text>
+
+  <rect x="390" y="170" width="220" height="48" rx="22" fill="#EDEDED" stroke="#5C5C5C" stroke-width="2"/>
+  <text x="500" y="199" text-anchor="middle" font-size="14">Fila de espera</text>
+
+  <line x1="500" y1="218" x2="500" y2="245" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+
+  <polygon points="500,250 580,290 500,330 420,290" fill="#FFF" stroke="#5C5C5C" stroke-width="2"/>
+  <text x="500" y="286" text-anchor="middle" font-size="12">fila vazia?</text>
+
+  <line x1="420" y1="290" x2="380" y2="290" stroke="#333" stroke-width="2"/>
+  <text x="380" y="280" text-anchor="middle" font-size="11" font-style="italic" fill="#666">sim</text>
+  <line x1="380" y1="290" x2="380" y2="380" stroke="#333" stroke-width="2"/>
+  <line x1="380" y1="380" x2="723" y2="380" stroke="#333" stroke-width="2"/>
+
+  <rect x="723" y="360" width="220" height="48" rx="22" fill="#DDF0E0" stroke="#4A9D5C" stroke-width="2"/>
+  <text x="833" y="384" text-anchor="middle" font-size="13">Dormir</text>
+  <text x="833" y="399" text-anchor="middle" font-size="11" fill="#666">wait()</text>
+
+  <line x1="723" y1="384" x2="610" y2="384" stroke="#333" stroke-width="2" stroke-dasharray="4,3"/>
+  <text x="618" y="376" font-size="11" font-style="italic" fill="#888">acorda por notifyAll</text>
+
+  <line x1="500" y1="330" x2="500" y2="355" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="510" y="345" font-size="11" font-style="italic" fill="#666">não</text>
+
+  <rect x="390" y="360" width="220" height="48" rx="22" fill="#EDEDED" stroke="#5C5C5C" stroke-width="2"/>
+  <text x="500" y="389" text-anchor="middle" font-size="14">Cliente sai da fila</text>
+
+  <line x1="610" y1="384" x2="723" y2="384" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+
+  <line x1="833" y1="408" x2="833" y2="435" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="723" y="440" width="220" height="48" rx="22" fill="#DDF0E0" stroke="#4A9D5C" stroke-width="2"/>
+  <text x="833" y="469" text-anchor="middle" font-size="14">Cortar cabelo</text>
+
+  <line x1="833" y1="488" x2="833" y2="515" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="723" y="520" width="220" height="48" rx="22" fill="#DDF0E0" stroke="#4A9D5C" stroke-width="2"/>
+  <text x="833" y="549" text-anchor="middle" font-size="14">terminarCorte()</text>
+
+  <line x1="723" y1="544" x2="610" y2="544" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="618" y="535" font-size="11" font-style="italic" fill="#666">notifyAll()</text>
+
+  <rect x="390" y="520" width="220" height="48" rx="22" fill="#EDEDED" stroke="#5C5C5C" stroke-width="2"/>
+  <text x="500" y="549" text-anchor="middle" font-size="14">Libera cliente</text>
+
+  <line x1="390" y1="544" x2="276" y2="544" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+
+  <line x1="166" y1="358" x2="166" y2="490" stroke="#333" stroke-width="2"/>
+  <text x="20" y="430" font-size="11" font-style="italic" fill="#888">aguardando</text>
+  <text x="20" y="444" font-size="11" font-style="italic" fill="#888">wait()</text>
+
+  <rect x="56" y="520" width="220" height="48" rx="22" fill="#E9E5FA" stroke="#6B5BD3" stroke-width="2"/>
+  <text x="166" y="549" text-anchor="middle" font-size="14">Corte concluído</text>
+
+  <line x1="166" y1="568" x2="166" y2="595" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="56" y="600" width="220" height="48" rx="22" fill="#E9E5FA" stroke="#6B5BD3" stroke-width="2"/>
+  <text x="166" y="629" text-anchor="middle" font-size="14">Sair da barbearia</text>
+
+  <line x1="166" y1="648" x2="166" y2="690" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+
+  <circle cx="166" cy="710" r="14" fill="none" stroke="black" stroke-width="2"/>
+  <circle cx="166" cy="710" r="7" fill="black"/>
+
+  <line x1="833" y1="568" x2="833" y2="640" stroke="#333" stroke-width="2"/>
+  <line x1="833" y1="640" x2="890" y2="640" stroke="#333" stroke-width="2"/>
+  <line x1="890" y1="640" x2="890" y2="144" stroke="#333" stroke-width="2"/>
+  <line x1="890" y1="144" x2="943" y2="144" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="843" y="610" font-size="11" font-style="italic" fill="#666">loop</text>
+
+  <circle cx="833" cy="710" r="14" fill="none" stroke="black" stroke-width="2"/>
+  <circle cx="833" cy="710" r="7" fill="black"/>
+  <line x1="833" y1="640" x2="833" y2="690" stroke="#333" stroke-width="2" stroke-dasharray="4,3"/>
+  <text x="700" y="680" font-size="11" font-style="italic" fill="#666">quando barbearia fecha</text>
+</svg>

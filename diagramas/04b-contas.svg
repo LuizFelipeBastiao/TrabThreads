@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 750" font-family="Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="200" height="750" fill="#F6F4FC"/>
+  <rect x="200" y="0" width="200" height="750" fill="#F0F4FA"/>
+  <rect x="400" y="0" width="200" height="750" fill="#F5F8F2"/>
+  <rect x="600" y="0" width="200" height="750" fill="#FBF6EC"/>
+  <rect x="800" y="0" width="300" height="750" fill="#F5F5F5"/>
+  <line x1="200" y1="0" x2="200" y2="750" stroke="#DDD"/>
+  <line x1="400" y1="0" x2="400" y2="750" stroke="#DDD"/>
+  <line x1="600" y1="0" x2="600" y2="750" stroke="#DDD"/>
+  <line x1="800" y1="0" x2="800" y2="750" stroke="#DDD"/>
+
+  <rect x="0" y="0" width="200" height="44" fill="#7E62C9"/>
+  <text x="100" y="29" text-anchor="middle" fill="white" font-size="15" font-weight="600">Saque</text>
+  <rect x="200" y="0" width="200" height="44" fill="#4A77C2"/>
+  <text x="300" y="29" text-anchor="middle" fill="white" font-size="15" font-weight="600">Depósito</text>
+  <rect x="400" y="0" width="200" height="44" fill="#4A9D5C"/>
+  <text x="500" y="29" text-anchor="middle" fill="white" font-size="15" font-weight="600">Crédito Juros</text>
+  <rect x="600" y="0" width="200" height="44" fill="#C28842"/>
+  <text x="700" y="29" text-anchor="middle" fill="white" font-size="15" font-weight="600">Transferência</text>
+  <rect x="800" y="0" width="300" height="44" fill="#5C5C5C"/>
+  <text x="950" y="29" text-anchor="middle" fill="white" font-size="15" font-weight="600">Conta (recurso)</text>
+
+  <circle cx="100" cy="75" r="9" fill="black"/>
+  <circle cx="300" cy="75" r="9" fill="black"/>
+  <circle cx="500" cy="75" r="9" fill="black"/>
+  <circle cx="700" cy="75" r="9" fill="black"/>
+
+  <line x1="100" y1="84" x2="100" y2="115" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="300" y1="84" x2="300" y2="115" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="500" y1="84" x2="500" y2="115" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="700" y1="84" x2="700" y2="115" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="20" y="120" width="160" height="48" rx="22" fill="#E6E0F5" stroke="#7E62C9" stroke-width="2"/>
+  <text x="100" y="149" text-anchor="middle" font-size="13">conta.sacar(v)</text>
+
+  <rect x="220" y="120" width="160" height="48" rx="22" fill="#E0E9F5" stroke="#4A77C2" stroke-width="2"/>
+  <text x="300" y="149" text-anchor="middle" font-size="13">conta.depositar(v)</text>
+
+  <rect x="420" y="120" width="160" height="48" rx="22" fill="#DDF0E0" stroke="#4A9D5C" stroke-width="2"/>
+  <text x="500" y="149" text-anchor="middle" font-size="13">creditarJuros(t)</text>
+
+  <rect x="620" y="120" width="160" height="48" rx="22" fill="#F5E6CC" stroke="#C28842" stroke-width="2"/>
+  <text x="700" y="149" text-anchor="middle" font-size="13">transferir(dst, v)</text>
+
+  <line x1="180" y1="144" x2="820" y2="220" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="380" y1="144" x2="820" y2="232" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="580" y1="144" x2="820" y2="244" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="780" y1="144" x2="820" y2="256" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <rect x="820" y="200" width="260" height="58" rx="22" fill="#EDEDED" stroke="#5C5C5C" stroke-width="2"/>
+  <text x="950" y="225" text-anchor="middle" font-size="14">semaforo.acquire()</text>
+  <text x="950" y="245" text-anchor="middle" font-size="11" fill="#666">(só 1 thread por vez)</text>
+
+  <line x1="950" y1="258" x2="950" y2="290" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="820" y="295" width="260" height="48" rx="22" fill="#EDEDED" stroke="#5C5C5C" stroke-width="2"/>
+  <text x="950" y="324" text-anchor="middle" font-size="14">Acessar saldo</text>
+
+  <line x1="950" y1="343" x2="950" y2="375" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+
+  <polygon points="950,380 1070,420 950,460 830,420" fill="#FFF" stroke="#5C5C5C" stroke-width="2"/>
+  <text x="950" y="416" text-anchor="middle" font-size="12">tipo da</text>
+  <text x="950" y="432" text-anchor="middle" font-size="12">operação?</text>
+
+  <line x1="830" y1="420" x2="810" y2="420" stroke="#333" stroke-width="2"/>
+  <line x1="810" y1="420" x2="810" y2="495" stroke="#333" stroke-width="2"/>
+  <line x1="810" y1="495" x2="820" y2="495" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="730" y="450" font-size="11" font-style="italic" fill="#666">saque/transf:</text>
+  <text x="730" y="464" font-size="11" font-style="italic" fill="#666">saldo -= v</text>
+
+  <line x1="1070" y1="420" x2="1090" y2="420" stroke="#333" stroke-width="2"/>
+  <line x1="1090" y1="420" x2="1090" y2="495" stroke="#333" stroke-width="2"/>
+  <line x1="1090" y1="495" x2="1080" y2="495" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="1095" y="450" font-size="11" font-style="italic" fill="#666">depósito/juros:</text>
+  <text x="1095" y="464" font-size="11" font-style="italic" fill="#666">saldo += v</text>
+
+  <rect x="820" y="475" width="260" height="48" rx="22" fill="#EDEDED" stroke="#5C5C5C" stroke-width="2"/>
+  <text x="950" y="504" text-anchor="middle" font-size="14">Modificar saldo</text>
+
+  <line x1="950" y1="523" x2="950" y2="555" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="820" y="560" width="260" height="48" rx="22" fill="#EDEDED" stroke="#5C5C5C" stroke-width="2"/>
+  <text x="950" y="589" text-anchor="middle" font-size="14">semaforo.release()</text>
+
+  <line x1="820" y1="584" x2="100" y2="200" stroke="#333" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="820" y1="584" x2="300" y2="200" stroke="#333" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="820" y1="584" x2="500" y2="200" stroke="#333" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="820" y1="584" x2="700" y2="200" stroke="#333" stroke-width="1.5" stroke-dasharray="4,3"/>
+
+  <circle cx="100" cy="220" r="14" fill="none" stroke="black" stroke-width="2"/>
+  <circle cx="100" cy="220" r="7" fill="black"/>
+  <circle cx="300" cy="220" r="14" fill="none" stroke="black" stroke-width="2"/>
+  <circle cx="300" cy="220" r="7" fill="black"/>
+  <circle cx="500" cy="220" r="14" fill="none" stroke="black" stroke-width="2"/>
+  <circle cx="500" cy="220" r="7" fill="black"/>
+  <circle cx="700" cy="220" r="14" fill="none" stroke="black" stroke-width="2"/>
+  <circle cx="700" cy="220" r="7" fill="black"/>
+
+  <text x="20" y="680" font-size="12" font-style="italic" fill="#666">Cada ação roda em sua própria thread.</text>
+  <text x="20" y="700" font-size="12" font-style="italic" fill="#666">A Conta protege o saldo com um Semaphore(1) — apenas uma thread modifica por vez.</text>
+  <text x="20" y="720" font-size="12" font-style="italic" fill="#666">Transferência usa o mesmo mecanismo em duas contas (origem e destino) sequencialmente.</text>
+</svg>
